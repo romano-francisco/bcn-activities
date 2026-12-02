@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:13:23.496370",
+  "generated_at": "2026-12-02T22:35:03.392167",
   "sources": [
     "cccb",
     "damm",
@@ -9,69 +9,8 @@
     "grec",
     "santpau"
   ],
-  "total": 93,
+  "total": 85,
   "events": [
-    {
-      "id": 1,
-      "date": "2026-11-26",
-      "date_end": "",
-      "time": "",
-      "title": "Blind Wine Tasting at Time Out Market",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "food",
-      "free": false,
-      "price": "",
-      "emoji": "🍜",
-      "bg": "#EBF5E8",
-      "tags": [
-        "food"
-      ],
-      "desc": "Do you all want to put your wine connoisseur skills to the test? Join us at Time Out Market Barcelona for a blind tasting by Petit Celler and Familia Torres for only €8.",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/blind-wine-tasting-at-time-out-market",
-      "image": "https://media.timeout.com/images/106329737/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
-    },
-    {
-      "id": 2,
-      "date": "2026-12-01",
-      "time": "18:00",
-      "title": "Visita a l'exposició «L'era atòmica» per a docents",
-      "venue": "CCCB",
-      "type": "culture",
-      "free": false,
-      "price": "",
-      "emoji": "🏛",
-      "bg": "#F0EBFF",
-      "tags": [
-        "culture"
-      ],
-      "desc": "26 de novembre i 1 de desembre 2026 Educació",
-      "url": "https://www.cccb.org/ca/w/activitats/visita-a-lexposicio-lera-atomica-per-a-docents",
-      "image": "https://www.cccb.org/documents/5316589/8042467/24+%281%29.jpg/a0e60f71-c63a-c72e-6300-1c7457769053?version=1.0&t=1794824953228",
-      "source": "CCCB"
-    },
-    {
-      "id": 3,
-      "date": "2026-12-01",
-      "date_end": "",
-      "time": "20:00",
-      "title": "Accademia Nazionale di Santa Cecilia & Harding",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "—Txaikovski i Brahms",
-      "url": "https://www.palaumusica.cat/ca/accademia-nazionale-di-santa-cecilia-harding_1586390",
-      "image": "https://www.palaumusica.cat/images/1586389/image_column.jpeg",
-      "source": "Palau de la Música"
-    },
     {
       "title": "Mercat dels Encants",
       "venue": "Encants Vells",
@@ -91,10 +30,10 @@
       "date": "2026-12-02",
       "date_end": "2026-12-02",
       "time": "09:00",
-      "id": 4
+      "id": 1
     },
     {
-      "id": 5,
+      "id": 2,
       "date": "2026-12-02",
       "time": "17:00",
       "title": "Visita comentada a l’exposició «Picasso i l’arquitectura», Museu Picasso",
@@ -113,7 +52,7 @@
       "source": "CCCB"
     },
     {
-      "id": 6,
+      "id": 3,
       "date": "2026-12-02",
       "time": "18:30",
       "title": "Dubai, el somni del segle XXI",
@@ -132,7 +71,7 @@
       "source": "CCCB"
     },
     {
-      "id": 7,
+      "id": 4,
       "date": "2026-12-03",
       "time": "12:00",
       "title": "Sobreviure a la calor. La ciutat i la crisi climàtica",
@@ -151,7 +90,7 @@
       "source": "CCCB"
     },
     {
-      "id": 8,
+      "id": 5,
       "date": "2026-12-03",
       "time": "17:00",
       "title": "Tot allò que balla",
@@ -170,7 +109,7 @@
       "source": "CCCB"
     },
     {
-      "id": 9,
+      "id": 6,
       "date": "2026-12-03",
       "time": "18:30",
       "title": "Colum McCann",
@@ -187,27 +126,6 @@
       "url": "https://www.cccb.org/ca/w/activitats/colum-mccann",
       "image": "https://www.cccb.org/documents/4284035/6523845/colum-mccann-cccb.jpg/3a0d260f-b541-89d6-ae24-55ea088443ec?version=1.0&t=1789558533325",
       "source": "CCCB"
-    },
-    {
-      "id": 10,
-      "date": "2026-12-04",
-      "date_end": "",
-      "time": "",
-      "title": "Bingo Musical 2000",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎵",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "Get ready to travel back to the 2000s and dance to the biggest hits at the Market’s Musical Bingo! On December 4, we’ll be hosting a very special edition of our Musical Bingo, where it’s not about who knows the most about music, but who’s most ready to party. An edition packed with divas: from Beyoncé, Shakira and Rihanna to Lady Gaga, David Guetta, INNA and many more artists who defined an entire generation.",
-      "url": "https://www.timeout.com/time-out-market-barcelona/nightlife/bingo-musical",
-      "image": "https://media.timeout.com/images/106271653/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
     },
     {
       "title": "Mercat dels Encants",
@@ -228,10 +146,10 @@
       "date": "2026-12-04",
       "date_end": "2026-12-04",
       "time": "09:00",
-      "id": 11
+      "id": 7
     },
     {
-      "id": 12,
+      "id": 8,
       "date": "2026-12-04",
       "time": "12:00",
       "title": "El poder de compartir les nostres històries",
@@ -250,7 +168,7 @@
       "source": "CCCB"
     },
     {
-      "id": 13,
+      "id": 9,
       "date": "2026-12-04",
       "time": "20:00",
       "title": "Descasada de Magalí Sare",
@@ -267,27 +185,6 @@
       "url": "https://www.cccb.org/ca/w/activitats/descasada",
       "image": "https://www.cccb.org/documents/5316589/7630301/Magal%C3%AD+Sare+Festival+Cl%C3%A0ssics.jpg/5f115f37-07cd-4b6a-c1c8-4524cadfc2fd?version=1.0&t=1790072577369",
       "source": "CCCB"
-    },
-    {
-      "id": 14,
-      "date": "2026-12-05",
-      "date_end": "",
-      "time": "",
-      "title": "Salsa Time",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎵",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "Do you like dancing salsa? Come and do it at Time Out Market! On Saturdays starting at 6 PM, we’re hosting a big dance hall with the music turned up so you can dance and let yourself go. Entry is €10, payable at the market itself, and capacity is limited to 400 people. Arrive early!",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/salsa-time-at-time-out-market",
-      "image": "https://media.timeout.com/images/106421202/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
     },
     {
       "title": "Mercat de Glòries",
@@ -308,7 +205,7 @@
       "date": "2026-12-05",
       "date_end": "2026-12-05",
       "time": "09:00",
-      "id": 15
+      "id": 10
     },
     {
       "title": "Mercat dels Encants",
@@ -329,10 +226,10 @@
       "date": "2026-12-05",
       "date_end": "2026-12-05",
       "time": "09:00",
-      "id": 16
+      "id": 11
     },
     {
-      "id": 17,
+      "id": 12,
       "date": "2026-12-05",
       "time": "18:00",
       "title": "Poetry Slam Barcelona",
@@ -351,7 +248,7 @@
       "source": "CCCB"
     },
     {
-      "id": 18,
+      "id": 13,
       "date": "2026-12-05",
       "date_end": "",
       "time": "18:30",
@@ -390,10 +287,10 @@
       "date": "2026-12-06",
       "date_end": "2026-12-06",
       "time": "",
-      "id": 19
+      "id": 14
     },
     {
-      "id": 20,
+      "id": 15,
       "date": "2026-12-08",
       "date_end": "",
       "time": "17:30",
@@ -432,10 +329,10 @@
       "date": "2026-12-09",
       "date_end": "2026-12-09",
       "time": "09:00",
-      "id": 21
+      "id": 16
     },
     {
-      "id": 22,
+      "id": 17,
       "date": "2026-12-09",
       "time": "17:00",
       "title": "Visita guiada a «Un teatre Lliure», Palau Robert",
@@ -454,7 +351,7 @@
       "source": "CCCB"
     },
     {
-      "id": 23,
+      "id": 18,
       "date": "2026-12-09",
       "time": "18:30",
       "title": "Salut",
@@ -473,7 +370,7 @@
       "source": "CCCB"
     },
     {
-      "id": 24,
+      "id": 19,
       "date": "2026-12-09",
       "date_end": "",
       "time": "20:00",
@@ -494,7 +391,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 25,
+      "id": 20,
       "date": "2026-12-10",
       "time": "",
       "title": "Reteena 2026 al CCCB",
@@ -507,7 +404,7 @@
       "tags": [
         "culture"
       ],
-      "desc": "10 - 11 de desembre 2026",
+      "desc": "10 - 11 de desembre 2026 Audiovisuals",
       "url": "https://www.cccb.org/ca/w/activitats/reteena-2026-al-cccb",
       "image": "https://www.cccb.org/documents/4284035/6555893/reteena_2026.jpg/fcd6f985-c3c9-5804-f791-d4065e60c6c5?version=1.0&t=1795780505271",
       "source": "CCCB"
@@ -531,7 +428,7 @@
       "date": "2026-12-11",
       "date_end": "2026-12-11",
       "time": "09:00",
-      "id": 26
+      "id": 21
     },
     {
       "title": "Mercat de Glòries",
@@ -552,7 +449,7 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 27
+      "id": 22
     },
     {
       "title": "Mercat dels Encants",
@@ -573,7 +470,7 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 28
+      "id": 23
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -594,10 +491,10 @@
       "date": "2026-12-13",
       "date_end": "2026-12-13",
       "time": "",
-      "id": 29
+      "id": 24
     },
     {
-      "id": 30,
+      "id": 25,
       "date": "2026-12-13",
       "time": "18:30",
       "title": "La Divina comèdia, III: «Paradís»",
@@ -616,7 +513,7 @@
       "source": "CCCB"
     },
     {
-      "id": 31,
+      "id": 26,
       "date": "2026-12-14",
       "time": "12:00",
       "title": "La bellesa i les pantalles",
@@ -635,7 +532,7 @@
       "source": "CCCB"
     },
     {
-      "id": 32,
+      "id": 27,
       "date": "2026-12-14",
       "time": "18:00",
       "title": "Presentació i visita a l'exposició «L'era atòmica»",
@@ -654,7 +551,7 @@
       "source": "CCCB"
     },
     {
-      "id": 33,
+      "id": 28,
       "date": "2026-12-15",
       "time": "18:30",
       "title": "Visita guiada a l'exposició «L'era atòmica» a càrrec de la Maria Ptqk",
@@ -673,7 +570,7 @@
       "source": "CCCB"
     },
     {
-      "id": 34,
+      "id": 29,
       "date": "2026-12-15",
       "time": "19:00",
       "title": "Digues que m'estimes, Montserrat Roig",
@@ -692,7 +589,7 @@
       "source": "CCCB"
     },
     {
-      "id": 35,
+      "id": 30,
       "date": "2026-12-15",
       "date_end": "",
       "time": "20:00",
@@ -731,10 +628,10 @@
       "date": "2026-12-16",
       "date_end": "2026-12-16",
       "time": "09:00",
-      "id": 36
+      "id": 31
     },
     {
-      "id": 37,
+      "id": 32,
       "date": "2026-12-16",
       "time": "18:30",
       "title": "«Imaginar la fi», d'Eudald Espluga",
@@ -753,7 +650,7 @@
       "source": "CCCB"
     },
     {
-      "id": 38,
+      "id": 33,
       "date": "2026-12-16",
       "date_end": "",
       "time": "20:00",
@@ -774,7 +671,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 39,
+      "id": 34,
       "date": "2026-12-17",
       "time": "18:30",
       "title": "Leviatan, de Thomas Hobbes",
@@ -793,7 +690,7 @@
       "source": "CCCB"
     },
     {
-      "id": 40,
+      "id": 35,
       "date": "2026-12-17",
       "date_end": "",
       "time": "20:00",
@@ -814,27 +711,6 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 41,
-      "date": "2026-12-18",
-      "date_end": "",
-      "time": "",
-      "title": "Language Exchange Barcelona",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "food",
-      "free": false,
-      "price": "",
-      "emoji": "🍜",
-      "bg": "#EBF5E8",
-      "tags": [
-        "food"
-      ],
-      "desc": "Want to practise English, French or any other language, but can't face studying grammar? At Time Out Market Barcelona, we've got a much better idea: learn through conversation, with a drink in hand and surrounded by people from all over the world. Throughout November, we're teaming up with Barcelona Language Exchange to turn Fridays into a meeting point for anyone looking to practise languages, make new friends and discover different cultures.",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/language-exchange-barcelona",
-      "image": "https://media.timeout.com/images/106464235/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
-    },
-    {
       "title": "Mercat dels Encants",
       "venue": "Encants Vells",
       "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
@@ -853,7 +729,28 @@
       "date": "2026-12-18",
       "date_end": "2026-12-18",
       "time": "09:00",
-      "id": 42
+      "id": 36
+    },
+    {
+      "id": 37,
+      "date": "2026-12-18",
+      "date_end": "",
+      "time": "19:00",
+      "title": "Oratori de Nadal de Bach",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "—Collegium Vocale Gent & Herreweghe",
+      "url": "https://www.palaumusica.cat/ca/oratori-de-nadal-de-bach_1624035",
+      "image": "https://www.palaumusica.cat/images/1624034/image_column.jpg",
+      "source": "Palau de la Música"
     },
     {
       "title": "Mercat de Glòries",
@@ -874,7 +771,7 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 43
+      "id": 38
     },
     {
       "title": "Mercat dels Encants",
@@ -895,10 +792,10 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 44
+      "id": 39
     },
     {
-      "id": 45,
+      "id": 40,
       "date": "2026-12-19",
       "time": "11:00",
       "title": "Anti-Gutter",
@@ -935,7 +832,7 @@
       "date": "2026-12-20",
       "date_end": "2026-12-20",
       "time": "",
-      "id": 46
+      "id": 41
     },
     {
       "title": "Mercat dels Encants",
@@ -956,7 +853,7 @@
       "date": "2026-12-23",
       "date_end": "2026-12-23",
       "time": "09:00",
-      "id": 47
+      "id": 42
     },
     {
       "title": "Mercat dels Encants",
@@ -977,10 +874,10 @@
       "date": "2026-12-25",
       "date_end": "2026-12-25",
       "time": "09:00",
-      "id": 48
+      "id": 43
     },
     {
-      "id": 49,
+      "id": 44,
       "date": "2026-12-25",
       "time": "10:00",
       "title": "Visita el Mirador del CCCB 2026",
@@ -1017,7 +914,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 50
+      "id": 45
     },
     {
       "title": "Mercat dels Encants",
@@ -1038,7 +935,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 51
+      "id": 46
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -1059,10 +956,10 @@
       "date": "2026-12-27",
       "date_end": "2026-12-27",
       "time": "",
-      "id": 52
+      "id": 47
     },
     {
-      "id": 53,
+      "id": 48,
       "date": "2026-12-28",
       "date_end": "",
       "time": "20:30",
@@ -1083,28 +980,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 54,
-      "date": "2027-01-15",
-      "date_end": "",
-      "time": "",
-      "title": "Time Out Market Foodie Christmas Gift Card",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "food",
-      "free": false,
-      "price": "",
-      "emoji": "🍜",
-      "bg": "#EBF5E8",
-      "tags": [
-        "food"
-      ],
-      "desc": "This Christmas, we want you to give much more than just a meal: a culinary experience to enjoy, share and remember. That's why, at Time Out Market Barcelona, we've prepared our €30, €50 and €80 gift cards, perfect for surprising anyone who loves good food.",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/time-out-market-foodie-christmas-gift-card",
-      "image": "https://media.timeout.com/images/106353483/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
-    },
-    {
-      "id": 55,
+      "id": 49,
       "date": "2027-01-18",
       "time": "18:30",
       "title": "Energia nuclear i transició energètica",
@@ -1123,7 +999,7 @@
       "source": "CCCB"
     },
     {
-      "id": 56,
+      "id": 50,
       "date": "2027-01-20",
       "time": "18:30",
       "title": "«Últimos especímenes antes de la extinción», de Maria Reva",
@@ -1142,7 +1018,7 @@
       "source": "CCCB"
     },
     {
-      "id": 57,
+      "id": 51,
       "date": "2027-01-22",
       "time": "11:30",
       "title": "Anem al circ!",
@@ -1161,7 +1037,7 @@
       "source": "CCCB"
     },
     {
-      "id": 58,
+      "id": 52,
       "date": "2027-01-23",
       "time": "11:00",
       "title": "Imaginar el risc",
@@ -1180,7 +1056,7 @@
       "source": "CCCB"
     },
     {
-      "id": 59,
+      "id": 53,
       "date": "2027-01-28",
       "time": "18:30",
       "title": "Totalitarisme tecnològic",
@@ -1199,7 +1075,7 @@
       "source": "CCCB"
     },
     {
-      "id": 60,
+      "id": 54,
       "date": "2027-01-29",
       "time": "19:00",
       "title": "\"She Shoots Her Colours All Around\". Les pel·lícules i les companyes de Viktoria Schmid",
@@ -1218,7 +1094,7 @@
       "source": "CCCB"
     },
     {
-      "id": 61,
+      "id": 55,
       "date": "2027-01-31",
       "time": "18:30",
       "title": "Mapes cap enlloc. Spiral Jetty i altres paisatges fabulats",
@@ -1237,7 +1113,7 @@
       "source": "CCCB"
     },
     {
-      "id": 62,
+      "id": 56,
       "date": "2027-02-02",
       "time": "18:30",
       "title": "El llenguatge del poder i l’amenaça nuclear",
@@ -1256,7 +1132,7 @@
       "source": "CCCB"
     },
     {
-      "id": 63,
+      "id": 57,
       "date": "2027-02-04",
       "time": "19:00",
       "title": "Amunt i avall: el cinema d'Ernie Gehr",
@@ -1275,7 +1151,7 @@
       "source": "CCCB"
     },
     {
-      "id": 64,
+      "id": 58,
       "date": "2027-02-07",
       "time": "18:30",
       "title": "Matèries afectives. Tres pel·lícules de Gunvor Nelson",
@@ -1294,7 +1170,7 @@
       "source": "CCCB"
     },
     {
-      "id": 65,
+      "id": 59,
       "date": "2027-02-09",
       "time": "18:30",
       "title": "Les armes nuclears: una inseguretat infinita",
@@ -1313,7 +1189,7 @@
       "source": "CCCB"
     },
     {
-      "id": 66,
+      "id": 60,
       "date": "2027-02-13",
       "time": "11:00",
       "title": "Refugi",
@@ -1332,7 +1208,7 @@
       "source": "CCCB"
     },
     {
-      "id": 67,
+      "id": 61,
       "date": "2027-02-13",
       "time": "18:30",
       "title": "J. V. Foix, faroner de l’Eterna Permanència",
@@ -1347,11 +1223,11 @@
       ],
       "desc": "13 de gener - 17 de febrer 2027 Cursos i tallers",
       "url": "https://www.cccb.org/ca/w/activitats/j-v-foix",
-      "image": "https://www.cccb.org/documents/4284035/8058857/Foix_v2.jpg/2ba7ad33-c134-97c2-4ff4-50640b042207?version=1.0&t=1795693994780",
+      "image": "https://www.cccb.org/documents/4284035/6555884/J.V.-Foix%2C-1954---Imatge-cedida-per-la-Fundaci%C3%B3-J.V_web-CCCB.jpg/f379b289-a034-f08f-1f9f-0756ea2a7bcf?version=1.0&t=1796204757485",
       "source": "CCCB"
     },
     {
-      "id": 68,
+      "id": 62,
       "date": "2027-02-14",
       "time": "18:30",
       "title": "L'Odissea",
@@ -1370,10 +1246,10 @@
       "source": "CCCB"
     },
     {
-      "id": 69,
+      "id": 63,
       "date": "2027-02-16",
       "time": "18:30",
-      "title": "Promeses nuclears: de la fusió als reactors modulars de fisió",
+      "title": "Promeses nuclears: de la fusió als reactors modulars de fissió",
       "venue": "CCCB",
       "type": "culture",
       "free": false,
@@ -1389,7 +1265,7 @@
       "source": "CCCB"
     },
     {
-      "id": 70,
+      "id": 64,
       "date": "2027-02-17",
       "time": "18:30",
       "title": "«Pel cantó de Swann», de Marcel Proust",
@@ -1408,7 +1284,7 @@
       "source": "CCCB"
     },
     {
-      "id": 71,
+      "id": 65,
       "date": "2027-02-18",
       "time": "19:00",
       "title": "Les múltiples formes del desconegut. El cinema de James Otis",
@@ -1427,7 +1303,7 @@
       "source": "CCCB"
     },
     {
-      "id": 72,
+      "id": 66,
       "date": "2027-02-20",
       "time": "11:00",
       "title": "D’on ve l’electricitat?",
@@ -1446,7 +1322,7 @@
       "source": "CCCB"
     },
     {
-      "id": 73,
+      "id": 67,
       "date": "2027-02-20",
       "time": "19:00",
       "title": "Culte atòmic",
@@ -1465,7 +1341,7 @@
       "source": "CCCB"
     },
     {
-      "id": 74,
+      "id": 68,
       "date": "2027-02-21",
       "time": "18:30",
       "title": "Ascens i caiguda de la ciutat maragda. Mahagonny, de Harry Smith",
@@ -1484,7 +1360,7 @@
       "source": "CCCB"
     },
     {
-      "id": 75,
+      "id": 69,
       "date": "2027-02-23",
       "time": "18:30",
       "title": "El que queda enrere: residus i promeses energètiques",
@@ -1503,7 +1379,7 @@
       "source": "CCCB"
     },
     {
-      "id": 76,
+      "id": 70,
       "date": "2027-02-25",
       "time": "19:00",
       "title": "Formes de l’amor. El cinema de Maria Lang i Ute Aurand",
@@ -1522,7 +1398,7 @@
       "source": "CCCB"
     },
     {
-      "id": 77,
+      "id": 71,
       "date": "2027-02-28",
       "time": "18:30",
       "title": "Günther Anders: ètica i catàstrofe",
@@ -1541,7 +1417,7 @@
       "source": "CCCB"
     },
     {
-      "id": 78,
+      "id": 72,
       "date": "2027-02-28",
       "time": "18:30",
       "title": "El ritme de les meves pel·lícules és el ritme de la meva sang: el cinema-diari de Teo Hernández",
@@ -1560,7 +1436,7 @@
       "source": "CCCB"
     },
     {
-      "id": 79,
+      "id": 73,
       "date": "2027-03-05",
       "time": "18:30",
       "title": "Ressonàncies atòmiques",
@@ -1579,7 +1455,7 @@
       "source": "CCCB"
     },
     {
-      "id": 80,
+      "id": 74,
       "date": "2027-03-06",
       "time": "11:00",
       "title": "Diagramar l’intractable",
@@ -1598,7 +1474,7 @@
       "source": "CCCB"
     },
     {
-      "id": 81,
+      "id": 75,
       "date": "2027-03-17",
       "time": "18:30",
       "title": "«Desconeguts en un tren», de Patricia Highsmith",
@@ -1617,7 +1493,7 @@
       "source": "CCCB"
     },
     {
-      "id": 82,
+      "id": 76,
       "date": "2027-03-18",
       "time": "18:30",
       "title": "Una justícia per protegir els drets de les generacions futures",
@@ -1636,7 +1512,7 @@
       "source": "CCCB"
     },
     {
-      "id": 83,
+      "id": 77,
       "date": "2027-03-21",
       "time": "18:30",
       "title": "El contracte sexual, de Carole Pateman",
@@ -1655,7 +1531,7 @@
       "source": "CCCB"
     },
     {
-      "id": 84,
+      "id": 78,
       "date": "2027-03-22",
       "time": "18:30",
       "title": "Beure",
@@ -1674,7 +1550,7 @@
       "source": "CCCB"
     },
     {
-      "id": 85,
+      "id": 79,
       "date": "2027-03-24",
       "time": "18:30",
       "title": "Per un humanisme radical",
@@ -1693,29 +1569,7 @@
       "source": "CCCB"
     },
     {
-      "id": 86,
-      "date": "2027-03-31",
-      "date_end": "",
-      "time": "",
-      "title": "All the Sports Action on the Big Screen at Time Out Market",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "food",
-      "free": true,
-      "price": "Free",
-      "emoji": "🍜",
-      "bg": "#EBF5E8",
-      "tags": [
-        "food",
-        "free"
-      ],
-      "desc": "The sports season is kicking off! And at Time Out Market, we’re ready to enjoy all the action in the best possible setting: a giant screen, a buzzing atmosphere, a terrace overlooking the sea where you can take a break, and a selection of cuisines from around the world that have dropped anchor at the Market. Best of all, the experience is completely free. What more could you ask for?",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/tot-lesport-en-pantalla-gran-al-time-out-market",
-      "image": "https://media.timeout.com/images/106453261/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
-    },
-    {
-      "id": 87,
+      "id": 80,
       "date": "2027-04-02",
       "time": "16:00",
       "title": "«L'era atòmica» per a persones amb ceguesa o baixa visió",
@@ -1734,7 +1588,7 @@
       "source": "CCCB"
     },
     {
-      "id": 88,
+      "id": 81,
       "date": "2027-05-02",
       "time": "18:30",
       "title": "La novel·la de no-ficció",
@@ -1753,7 +1607,7 @@
       "source": "CCCB"
     },
     {
-      "id": 89,
+      "id": 82,
       "date": "2027-05-15",
       "time": "11:00",
       "title": "Impressions tèrmiques",
@@ -1772,7 +1626,7 @@
       "source": "CCCB"
     },
     {
-      "id": 90,
+      "id": 83,
       "date": "2027-05-19",
       "time": "11:00",
       "title": "Tertúlia atòmica",
@@ -1791,7 +1645,7 @@
       "source": "CCCB"
     },
     {
-      "id": 91,
+      "id": 84,
       "date": "2027-06-11",
       "time": "18:30",
       "title": "Shakespeare, l’alliberament d'allò humà",
@@ -1810,7 +1664,7 @@
       "source": "CCCB"
     },
     {
-      "id": 92,
+      "id": 85,
       "date": "2027-06-28",
       "time": "18:00",
       "title": "Cineclub Xcèntric",
@@ -1827,28 +1681,6 @@
       "url": "https://www.cccb.org/ca/w/activitats/cineclub-xcentric",
       "image": "https://www.cccb.org/documents/4284035/4646826/audience_captura_miniatura.jpg/9786fafd-9707-3222-f4d3-47e6dfb477e7?version=1.0&t=1773316196443",
       "source": "CCCB"
-    },
-    {
-      "id": 93,
-      "date": "2027-07-01",
-      "date_end": "",
-      "time": "",
-      "title": "Enjoy Time Out Market Club Discounts",
-      "venue": "Time Out Market Barcelona",
-      "venue_address": "Moll d'Espanya del Port Vell, s/n, 08039 Barcelona",
-      "type": "music",
-      "free": true,
-      "price": "Free",
-      "emoji": "🎵",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music",
-        "free"
-      ],
-      "desc": "If you live in Catalonia and are over 18, the Time Out Market Club is for you. Joining is free and easy: just fill in the registration form and download the digital card to your phone, available for both iPhone and Android. Once you’ve added it to your digital wallet, you can start enjoying all the benefits.",
-      "url": "https://www.timeout.com/time-out-market-barcelona/things-to-do/gaudeix-dels-descomptes-del-time-out-market-club",
-      "image": "https://media.timeout.com/images/106384215/750/422/image.jpg",
-      "source": "Time Out Market Barcelona"
     }
   ]
 }
