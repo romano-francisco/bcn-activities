@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:39:40.055321",
+  "generated_at": "2026-12-08T11:47:51.382469",
   "sources": [
     "cccb",
     "damm",
@@ -32,27 +32,6 @@
     },
     {
       "id": 2,
-      "date": "2026-12-07",
-      "date_end": "",
-      "time": "18:00",
-      "title": "La flauta màgica de Wolfgang Amadeus Mozart",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "Josep Miquel Mindán - Jaume Villanueva",
-      "url": "https://www.palaumusica.cat/ca/la-flauta-magica-de-wolfgang-amadeus-mozart_1076055",
-      "image": "https://www.palaumusica.cat/images/1553039/image_column.jpg",
-      "source": "Palau de la Música"
-    },
-    {
-      "id": 3,
       "date": "2026-12-08",
       "date_end": "",
       "time": "17:30",
@@ -70,6 +49,27 @@
       "desc": "—Orquestra Simfònica del Vallès & Rubio",
       "url": "https://www.palaumusica.cat/ca/pop-rock-simfonic_1623757",
       "image": "https://www.palaumusica.cat/images/1634024/image_column.jpg",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 3,
+      "date": "2026-12-08",
+      "date_end": "",
+      "time": "21:30",
+      "title": "Gran Gala Flamenc",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "",
+      "url": "https://www.palaumusica.cat/ca/gran-gala-flamenc_927626",
+      "image": "https://www.palaumusica.cat/images/163703/image_column.webp",
       "source": "Palau de la Música"
     },
     {
