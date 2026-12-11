@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:13:19.180549",
+  "generated_at": "2026-12-11T16:14:57.161507",
   "sources": [
     "cccb",
     "damm",
@@ -9,7 +9,7 @@
     "grec",
     "santpau"
   ],
-  "total": 83,
+  "total": 85,
   "events": [
     {
       "id": 1,
@@ -69,27 +69,6 @@
       "source": "CCCB"
     },
     {
-      "id": 4,
-      "date": "2026-12-10",
-      "date_end": "",
-      "time": "20:00",
-      "title": "Alexandra Dovgan",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "",
-      "url": "https://www.palaumusica.cat/ca/alexandra-dovgan_1624074",
-      "image": "https://www.palaumusica.cat/images/1782419/image_column.jpg",
-      "source": "Palau de la Música"
-    },
-    {
       "title": "Mercat dels Encants",
       "venue": "Encants Vells",
       "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
@@ -108,7 +87,49 @@
       "date": "2026-12-11",
       "date_end": "2026-12-11",
       "time": "09:00",
-      "id": 5
+      "id": 4
+    },
+    {
+      "id": 5,
+      "date": "2026-12-11",
+      "date_end": "",
+      "time": "19:30",
+      "title": "Les barques volen pel cel",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "—Converses entre els germans Pau i Enric Casals",
+      "url": "https://www.palaumusica.cat/ca/les-barques-volen-pel-cel_1650612",
+      "image": "https://www.palaumusica.cat/images/1661018/image_column.jpg",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 6,
+      "date": "2026-12-11",
+      "date_end": "",
+      "time": "20:00",
+      "title": "DJ Délica – Les quatre estacions, Vivaldi",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "",
+      "url": "https://www.palaumusica.cat/ca/dj-delica-les-quatre-estacions-vivaldi_1663604",
+      "image": "https://www.palaumusica.cat/images/1663560/image_column.jpg",
+      "source": "Palau de la Música"
     },
     {
       "title": "Mercat de Glòries",
@@ -129,7 +150,7 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 6
+      "id": 7
     },
     {
       "title": "Mercat dels Encants",
@@ -150,7 +171,7 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 7
+      "id": 8
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -171,10 +192,10 @@
       "date": "2026-12-13",
       "date_end": "2026-12-13",
       "time": "",
-      "id": 8
+      "id": 9
     },
     {
-      "id": 9,
+      "id": 10,
       "date": "2026-12-13",
       "time": "18:30",
       "title": "La Divina comèdia, III: «Paradís»",
@@ -193,7 +214,7 @@
       "source": "CCCB"
     },
     {
-      "id": 10,
+      "id": 11,
       "date": "2026-12-13",
       "date_end": "",
       "time": "21:30",
@@ -214,7 +235,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 11,
+      "id": 12,
       "date": "2026-12-14",
       "time": "12:00",
       "title": "La bellesa i les pantalles",
@@ -233,7 +254,7 @@
       "source": "CCCB"
     },
     {
-      "id": 12,
+      "id": 13,
       "date": "2026-12-14",
       "time": "18:00",
       "title": "Presentació i visita a l'exposició «L'era atòmica»",
@@ -252,7 +273,7 @@
       "source": "CCCB"
     },
     {
-      "id": 13,
+      "id": 14,
       "date": "2026-12-15",
       "time": "18:30",
       "title": "Visita guiada a l'exposició «L'era atòmica» a càrrec de la Maria Ptqk",
@@ -271,7 +292,7 @@
       "source": "CCCB"
     },
     {
-      "id": 14,
+      "id": 15,
       "date": "2026-12-15",
       "time": "19:00",
       "title": "Digues que m'estimes, Montserrat Roig",
@@ -290,7 +311,7 @@
       "source": "CCCB"
     },
     {
-      "id": 15,
+      "id": 16,
       "date": "2026-12-15",
       "date_end": "",
       "time": "20:00",
@@ -329,10 +350,10 @@
       "date": "2026-12-16",
       "date_end": "2026-12-16",
       "time": "09:00",
-      "id": 16
+      "id": 17
     },
     {
-      "id": 17,
+      "id": 18,
       "date": "2026-12-16",
       "time": "18:30",
       "title": "«Imaginar la fi», d'Eudald Espluga",
@@ -351,7 +372,7 @@
       "source": "CCCB"
     },
     {
-      "id": 18,
+      "id": 19,
       "date": "2026-12-16",
       "date_end": "",
       "time": "20:00",
@@ -372,7 +393,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 19,
+      "id": 20,
       "date": "2026-12-17",
       "time": "18:30",
       "title": "Leviatan, de Thomas Hobbes",
@@ -391,7 +412,7 @@
       "source": "CCCB"
     },
     {
-      "id": 20,
+      "id": 21,
       "date": "2026-12-17",
       "date_end": "",
       "time": "20:00",
@@ -430,10 +451,10 @@
       "date": "2026-12-18",
       "date_end": "2026-12-18",
       "time": "09:00",
-      "id": 21
+      "id": 22
     },
     {
-      "id": 22,
+      "id": 23,
       "date": "2026-12-18",
       "date_end": "",
       "time": "19:00",
@@ -472,7 +493,7 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 23
+      "id": 24
     },
     {
       "title": "Mercat dels Encants",
@@ -493,10 +514,10 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 24
+      "id": 25
     },
     {
-      "id": 25,
+      "id": 26,
       "date": "2026-12-19",
       "time": "11:00",
       "title": "Anti-Gutter",
@@ -533,10 +554,10 @@
       "date": "2026-12-20",
       "date_end": "2026-12-20",
       "time": "",
-      "id": 26
+      "id": 27
     },
     {
-      "id": 27,
+      "id": 28,
       "date": "2026-12-20",
       "date_end": "",
       "time": "18:30",
@@ -575,7 +596,7 @@
       "date": "2026-12-23",
       "date_end": "2026-12-23",
       "time": "09:00",
-      "id": 28
+      "id": 29
     },
     {
       "title": "Mercat dels Encants",
@@ -596,10 +617,10 @@
       "date": "2026-12-25",
       "date_end": "2026-12-25",
       "time": "09:00",
-      "id": 29
+      "id": 30
     },
     {
-      "id": 30,
+      "id": 31,
       "date": "2026-12-25",
       "time": "10:00",
       "title": "Visita el Mirador del CCCB 2026",
@@ -618,7 +639,7 @@
       "source": "CCCB"
     },
     {
-      "id": 31,
+      "id": 32,
       "date": "2026-12-25",
       "date_end": "",
       "time": "19:00",
@@ -657,7 +678,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 32
+      "id": 33
     },
     {
       "title": "Mercat dels Encants",
@@ -678,7 +699,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 33
+      "id": 34
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -699,10 +720,10 @@
       "date": "2026-12-27",
       "date_end": "2026-12-27",
       "time": "",
-      "id": 34
+      "id": 35
     },
     {
-      "id": 35,
+      "id": 36,
       "date": "2026-12-28",
       "date_end": "",
       "time": "12:00",
@@ -741,7 +762,7 @@
       "date": "2026-12-30",
       "date_end": "2026-12-30",
       "time": "09:00",
-      "id": 36
+      "id": 37
     },
     {
       "title": "Mercat dels Encants",
@@ -762,7 +783,7 @@
       "date": "2027-01-01",
       "date_end": "2027-01-01",
       "time": "09:00",
-      "id": 37
+      "id": 38
     },
     {
       "title": "Mercat de Glòries",
@@ -783,7 +804,7 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 38
+      "id": 39
     },
     {
       "title": "Mercat dels Encants",
@@ -804,7 +825,7 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 39
+      "id": 40
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -825,7 +846,7 @@
       "date": "2027-01-03",
       "date_end": "2027-01-03",
       "time": "",
-      "id": 40
+      "id": 41
     },
     {
       "title": "Mercat dels Encants",
@@ -846,10 +867,10 @@
       "date": "2027-01-06",
       "date_end": "2027-01-06",
       "time": "09:00",
-      "id": 41
+      "id": 42
     },
     {
-      "id": 42,
+      "id": 43,
       "date": "2027-01-18",
       "time": "18:30",
       "title": "Energia nuclear i transició energètica",
@@ -868,7 +889,7 @@
       "source": "CCCB"
     },
     {
-      "id": 43,
+      "id": 44,
       "date": "2027-01-19",
       "time": "12:00",
       "title": "Transició energètica i crisi climàtica",
@@ -887,7 +908,7 @@
       "source": "CCCB"
     },
     {
-      "id": 44,
+      "id": 45,
       "date": "2027-01-20",
       "time": "18:30",
       "title": "«Últimos especímenes antes de la extinción», de Maria Reva",
@@ -906,7 +927,7 @@
       "source": "CCCB"
     },
     {
-      "id": 45,
+      "id": 46,
       "date": "2027-01-22",
       "time": "11:30",
       "title": "Anem al circ!",
@@ -925,7 +946,7 @@
       "source": "CCCB"
     },
     {
-      "id": 46,
+      "id": 47,
       "date": "2027-01-23",
       "time": "11:00",
       "title": "Imaginar el risc",
@@ -944,7 +965,7 @@
       "source": "CCCB"
     },
     {
-      "id": 47,
+      "id": 48,
       "date": "2027-01-25",
       "time": "12:00",
       "title": "Pensar una economia per combatre les desigualtats",
@@ -963,7 +984,7 @@
       "source": "CCCB"
     },
     {
-      "id": 48,
+      "id": 49,
       "date": "2027-01-28",
       "time": "18:30",
       "title": "Totalitarisme tecnològic",
@@ -982,7 +1003,7 @@
       "source": "CCCB"
     },
     {
-      "id": 49,
+      "id": 50,
       "date": "2027-01-29",
       "time": "19:00",
       "title": "\"She Shoots Her Colours All Around\". Les pel·lícules i les companyes de Viktoria Schmid",
@@ -1001,7 +1022,7 @@
       "source": "CCCB"
     },
     {
-      "id": 50,
+      "id": 51,
       "date": "2027-01-31",
       "time": "18:30",
       "title": "Mapes cap enlloc. Spiral Jetty i altres paisatges fabulats",
@@ -1020,7 +1041,7 @@
       "source": "CCCB"
     },
     {
-      "id": 51,
+      "id": 52,
       "date": "2027-02-02",
       "time": "18:30",
       "title": "El llenguatge del poder i l’amenaça nuclear",
@@ -1039,7 +1060,7 @@
       "source": "CCCB"
     },
     {
-      "id": 52,
+      "id": 53,
       "date": "2027-02-04",
       "time": "19:00",
       "title": "Amunt i avall: el cinema d'Ernie Gehr",
@@ -1058,7 +1079,7 @@
       "source": "CCCB"
     },
     {
-      "id": 53,
+      "id": 54,
       "date": "2027-02-07",
       "time": "18:30",
       "title": "Matèries afectives. Tres pel·lícules de Gunvor Nelson",
@@ -1077,7 +1098,7 @@
       "source": "CCCB"
     },
     {
-      "id": 54,
+      "id": 55,
       "date": "2027-02-09",
       "time": "18:30",
       "title": "Les armes nuclears: una inseguretat infinita",
@@ -1096,7 +1117,7 @@
       "source": "CCCB"
     },
     {
-      "id": 55,
+      "id": 56,
       "date": "2027-02-13",
       "time": "11:00",
       "title": "Refugi",
@@ -1115,7 +1136,7 @@
       "source": "CCCB"
     },
     {
-      "id": 56,
+      "id": 57,
       "date": "2027-02-13",
       "time": "18:30",
       "title": "J. V. Foix, faroner de l’Eterna Permanència",
@@ -1134,7 +1155,7 @@
       "source": "CCCB"
     },
     {
-      "id": 57,
+      "id": 58,
       "date": "2027-02-14",
       "time": "18:30",
       "title": "L'Odissea",
@@ -1153,7 +1174,7 @@
       "source": "CCCB"
     },
     {
-      "id": 58,
+      "id": 59,
       "date": "2027-02-16",
       "time": "18:30",
       "title": "Promeses nuclears: de la fusió als reactors modulars de fissió",
@@ -1172,7 +1193,7 @@
       "source": "CCCB"
     },
     {
-      "id": 59,
+      "id": 60,
       "date": "2027-02-17",
       "time": "18:30",
       "title": "«Pel cantó de Swann», de Marcel Proust",
@@ -1191,7 +1212,7 @@
       "source": "CCCB"
     },
     {
-      "id": 60,
+      "id": 61,
       "date": "2027-02-18",
       "time": "19:00",
       "title": "Les múltiples formes del desconegut. El cinema de James Otis",
@@ -1210,7 +1231,7 @@
       "source": "CCCB"
     },
     {
-      "id": 61,
+      "id": 62,
       "date": "2027-02-20",
       "time": "11:00",
       "title": "D’on ve l’electricitat?",
@@ -1229,7 +1250,7 @@
       "source": "CCCB"
     },
     {
-      "id": 62,
+      "id": 63,
       "date": "2027-02-20",
       "time": "19:00",
       "title": "Culte atòmic",
@@ -1248,7 +1269,7 @@
       "source": "CCCB"
     },
     {
-      "id": 63,
+      "id": 64,
       "date": "2027-02-21",
       "time": "18:30",
       "title": "Ascens i caiguda de la ciutat maragda. Mahagonny, de Harry Smith",
@@ -1267,7 +1288,26 @@
       "source": "CCCB"
     },
     {
-      "id": 64,
+      "id": 65,
+      "date": "2027-02-22",
+      "time": "12:00",
+      "title": "L’energia que mou el món",
+      "venue": "CCCB",
+      "type": "culture",
+      "free": false,
+      "price": "",
+      "emoji": "🏛",
+      "bg": "#F0EBFF",
+      "tags": [
+        "culture"
+      ],
+      "desc": "22 de febrer 2027 Educació",
+      "url": "https://www.cccb.org/ca/w/activitats/lenergia-que-mou-el-mon",
+      "image": "https://www.cccb.org/documents/5316589/8113821/Mar+Reguant+1920x1080.jpg/fb408044-78c2-26e8-8a7b-1efd7c406897?version=1.0&t=1796895188590",
+      "source": "CCCB"
+    },
+    {
+      "id": 66,
       "date": "2027-02-23",
       "time": "18:30",
       "title": "El que queda enrere: residus i promeses energètiques",
@@ -1286,7 +1326,7 @@
       "source": "CCCB"
     },
     {
-      "id": 65,
+      "id": 67,
       "date": "2027-02-25",
       "time": "19:00",
       "title": "Formes de l’amor. El cinema de Maria Lang i Ute Aurand",
@@ -1305,7 +1345,7 @@
       "source": "CCCB"
     },
     {
-      "id": 66,
+      "id": 68,
       "date": "2027-02-28",
       "time": "18:30",
       "title": "Günther Anders: ètica i catàstrofe",
@@ -1324,7 +1364,7 @@
       "source": "CCCB"
     },
     {
-      "id": 67,
+      "id": 69,
       "date": "2027-02-28",
       "time": "18:30",
       "title": "El ritme de les meves pel·lícules és el ritme de la meva sang: el cinema-diari de Teo Hernández",
@@ -1343,7 +1383,7 @@
       "source": "CCCB"
     },
     {
-      "id": 68,
+      "id": 70,
       "date": "2027-03-03",
       "time": "12:00",
       "title": "Periodisme en vinyetes: còmics per entendre el món",
@@ -1362,7 +1402,7 @@
       "source": "CCCB"
     },
     {
-      "id": 69,
+      "id": 71,
       "date": "2027-03-05",
       "time": "12:00",
       "title": "Una història de l’àtom",
@@ -1381,7 +1421,7 @@
       "source": "CCCB"
     },
     {
-      "id": 70,
+      "id": 72,
       "date": "2027-03-05",
       "time": "18:30",
       "title": "Ressonàncies atòmiques",
@@ -1400,7 +1440,7 @@
       "source": "CCCB"
     },
     {
-      "id": 71,
+      "id": 73,
       "date": "2027-03-06",
       "time": "11:00",
       "title": "Diagramar l’intractable",
@@ -1419,7 +1459,7 @@
       "source": "CCCB"
     },
     {
-      "id": 72,
+      "id": 74,
       "date": "2027-03-17",
       "time": "18:30",
       "title": "«Desconeguts en un tren», de Patricia Highsmith",
@@ -1438,7 +1478,7 @@
       "source": "CCCB"
     },
     {
-      "id": 73,
+      "id": 75,
       "date": "2027-03-18",
       "time": "18:30",
       "title": "Una justícia per protegir els drets de les generacions futures",
@@ -1457,7 +1497,7 @@
       "source": "CCCB"
     },
     {
-      "id": 74,
+      "id": 76,
       "date": "2027-03-21",
       "time": "18:30",
       "title": "El contracte sexual, de Carole Pateman",
@@ -1476,7 +1516,7 @@
       "source": "CCCB"
     },
     {
-      "id": 75,
+      "id": 77,
       "date": "2027-03-22",
       "time": "18:30",
       "title": "Beure",
@@ -1495,7 +1535,7 @@
       "source": "CCCB"
     },
     {
-      "id": 76,
+      "id": 78,
       "date": "2027-03-24",
       "time": "18:30",
       "title": "Per un humanisme radical",
@@ -1514,7 +1554,7 @@
       "source": "CCCB"
     },
     {
-      "id": 77,
+      "id": 79,
       "date": "2027-04-02",
       "time": "16:00",
       "title": "«L'era atòmica» per a persones amb ceguesa o baixa visió",
@@ -1533,7 +1573,7 @@
       "source": "CCCB"
     },
     {
-      "id": 78,
+      "id": 80,
       "date": "2027-04-30",
       "time": "12:00",
       "title": "«L'era atòmica» en llengua de signes catalana (LSC)",
@@ -1552,7 +1592,7 @@
       "source": "CCCB"
     },
     {
-      "id": 79,
+      "id": 81,
       "date": "2027-05-02",
       "time": "18:30",
       "title": "La novel·la de no-ficció",
@@ -1571,7 +1611,7 @@
       "source": "CCCB"
     },
     {
-      "id": 80,
+      "id": 82,
       "date": "2027-05-15",
       "time": "11:00",
       "title": "Impressions tèrmiques",
@@ -1590,7 +1630,7 @@
       "source": "CCCB"
     },
     {
-      "id": 81,
+      "id": 83,
       "date": "2027-05-19",
       "time": "11:00",
       "title": "Tertúlia atòmica",
@@ -1609,7 +1649,7 @@
       "source": "CCCB"
     },
     {
-      "id": 82,
+      "id": 84,
       "date": "2027-06-11",
       "time": "18:30",
       "title": "Shakespeare, l’alliberament d'allò humà",
@@ -1628,7 +1668,7 @@
       "source": "CCCB"
     },
     {
-      "id": 83,
+      "id": 85,
       "date": "2027-06-28",
       "time": "18:00",
       "title": "Cineclub Xcèntric",
