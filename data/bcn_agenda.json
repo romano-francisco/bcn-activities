@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:14:57.161507",
+  "generated_at": "2026-12-12T15:31:09.541899",
   "sources": [
     "cccb",
     "damm",
@@ -50,88 +50,6 @@
       "source": "CCCB"
     },
     {
-      "id": 3,
-      "date": "2026-12-10",
-      "time": "",
-      "title": "Reteena 2026 al CCCB",
-      "venue": "CCCB",
-      "type": "culture",
-      "free": false,
-      "price": "",
-      "emoji": "🏛",
-      "bg": "#F0EBFF",
-      "tags": [
-        "culture"
-      ],
-      "desc": "10 - 11 de desembre 2026 Audiovisuals",
-      "url": "https://www.cccb.org/ca/w/activitats/reteena-2026-al-cccb",
-      "image": "https://www.cccb.org/documents/4284035/6555893/reteena_2026.jpg/fcd6f985-c3c9-5804-f791-d4065e60c6c5?version=1.0&t=1795780505271",
-      "source": "CCCB"
-    },
-    {
-      "title": "Mercat dels Encants",
-      "venue": "Encants Vells",
-      "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
-      "type": "food",
-      "free": true,
-      "price": "Gratuït",
-      "recurrence": "Dil·luns, Dimecres, Divendres i Dissabte 9h–20h",
-      "description": "El mercat de segona mà més gran de Barcelona, sota una coberta espectacular al costat de Glòries. Roba, mobles, col·leccionisme i rareses.",
-      "tags": [
-        "food",
-        "free"
-      ],
-      "emoji": "🏺",
-      "bg": "#EBF5E8",
-      "source": "Mercats BCN",
-      "date": "2026-12-11",
-      "date_end": "2026-12-11",
-      "time": "09:00",
-      "id": 4
-    },
-    {
-      "id": 5,
-      "date": "2026-12-11",
-      "date_end": "",
-      "time": "19:30",
-      "title": "Les barques volen pel cel",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "—Converses entre els germans Pau i Enric Casals",
-      "url": "https://www.palaumusica.cat/ca/les-barques-volen-pel-cel_1650612",
-      "image": "https://www.palaumusica.cat/images/1661018/image_column.jpg",
-      "source": "Palau de la Música"
-    },
-    {
-      "id": 6,
-      "date": "2026-12-11",
-      "date_end": "",
-      "time": "20:00",
-      "title": "DJ Délica – Les quatre estacions, Vivaldi",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "",
-      "url": "https://www.palaumusica.cat/ca/dj-delica-les-quatre-estacions-vivaldi_1663604",
-      "image": "https://www.palaumusica.cat/images/1663560/image_column.jpg",
-      "source": "Palau de la Música"
-    },
-    {
       "title": "Mercat de Glòries",
       "venue": "Mercat de Glòries",
       "venue_address": "Pl. de les Glòries Catalanes, 08018 Barcelona",
@@ -150,7 +68,7 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 7
+      "id": 3
     },
     {
       "title": "Mercat dels Encants",
@@ -171,7 +89,49 @@
       "date": "2026-12-12",
       "date_end": "2026-12-12",
       "time": "09:00",
-      "id": 8
+      "id": 4
+    },
+    {
+      "id": 5,
+      "date": "2026-12-12",
+      "date_end": "",
+      "time": "19:00",
+      "title": "Dia Mundial del Cant Coral 2026",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "",
+      "url": "https://www.palaumusica.cat/ca/dia-mundial-del-cant-coral-2026_1758215",
+      "image": "https://www.palaumusica.cat/images/1492496/image_column.jpg",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 6,
+      "date": "2026-12-12",
+      "date_end": "",
+      "time": "21:00",
+      "title": "Así Canta Jerez en Navidad",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "Gira 15è aniversari",
+      "url": "https://www.palaumusica.cat/ca/asi-canta-jerez-en-navidad_1629541",
+      "image": "https://www.palaumusica.cat/images/1770034/image_column.jpg",
+      "source": "Palau de la Música"
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -192,10 +152,10 @@
       "date": "2026-12-13",
       "date_end": "2026-12-13",
       "time": "",
-      "id": 9
+      "id": 7
     },
     {
-      "id": 10,
+      "id": 8,
       "date": "2026-12-13",
       "time": "18:30",
       "title": "La Divina comèdia, III: «Paradís»",
@@ -214,7 +174,7 @@
       "source": "CCCB"
     },
     {
-      "id": 11,
+      "id": 9,
       "date": "2026-12-13",
       "date_end": "",
       "time": "21:30",
@@ -235,7 +195,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 12,
+      "id": 10,
       "date": "2026-12-14",
       "time": "12:00",
       "title": "La bellesa i les pantalles",
@@ -254,7 +214,7 @@
       "source": "CCCB"
     },
     {
-      "id": 13,
+      "id": 11,
       "date": "2026-12-14",
       "time": "18:00",
       "title": "Presentació i visita a l'exposició «L'era atòmica»",
@@ -273,7 +233,7 @@
       "source": "CCCB"
     },
     {
-      "id": 14,
+      "id": 12,
       "date": "2026-12-15",
       "time": "18:30",
       "title": "Visita guiada a l'exposició «L'era atòmica» a càrrec de la Maria Ptqk",
@@ -292,7 +252,7 @@
       "source": "CCCB"
     },
     {
-      "id": 15,
+      "id": 13,
       "date": "2026-12-15",
       "time": "19:00",
       "title": "Digues que m'estimes, Montserrat Roig",
@@ -311,7 +271,7 @@
       "source": "CCCB"
     },
     {
-      "id": 16,
+      "id": 14,
       "date": "2026-12-15",
       "date_end": "",
       "time": "20:00",
@@ -350,10 +310,10 @@
       "date": "2026-12-16",
       "date_end": "2026-12-16",
       "time": "09:00",
-      "id": 17
+      "id": 15
     },
     {
-      "id": 18,
+      "id": 16,
       "date": "2026-12-16",
       "time": "18:30",
       "title": "«Imaginar la fi», d'Eudald Espluga",
@@ -372,7 +332,7 @@
       "source": "CCCB"
     },
     {
-      "id": 19,
+      "id": 17,
       "date": "2026-12-16",
       "date_end": "",
       "time": "20:00",
@@ -393,7 +353,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 20,
+      "id": 18,
       "date": "2026-12-17",
       "time": "18:30",
       "title": "Leviatan, de Thomas Hobbes",
@@ -412,7 +372,7 @@
       "source": "CCCB"
     },
     {
-      "id": 21,
+      "id": 19,
       "date": "2026-12-17",
       "date_end": "",
       "time": "20:00",
@@ -451,10 +411,10 @@
       "date": "2026-12-18",
       "date_end": "2026-12-18",
       "time": "09:00",
-      "id": 22
+      "id": 20
     },
     {
-      "id": 23,
+      "id": 21,
       "date": "2026-12-18",
       "date_end": "",
       "time": "19:00",
@@ -493,7 +453,7 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 24
+      "id": 22
     },
     {
       "title": "Mercat dels Encants",
@@ -514,10 +474,10 @@
       "date": "2026-12-19",
       "date_end": "2026-12-19",
       "time": "09:00",
-      "id": 25
+      "id": 23
     },
     {
-      "id": 26,
+      "id": 24,
       "date": "2026-12-19",
       "time": "11:00",
       "title": "Anti-Gutter",
@@ -554,10 +514,10 @@
       "date": "2026-12-20",
       "date_end": "2026-12-20",
       "time": "",
-      "id": 27
+      "id": 25
     },
     {
-      "id": 28,
+      "id": 26,
       "date": "2026-12-20",
       "date_end": "",
       "time": "18:30",
@@ -596,7 +556,7 @@
       "date": "2026-12-23",
       "date_end": "2026-12-23",
       "time": "09:00",
-      "id": 29
+      "id": 27
     },
     {
       "title": "Mercat dels Encants",
@@ -617,10 +577,10 @@
       "date": "2026-12-25",
       "date_end": "2026-12-25",
       "time": "09:00",
-      "id": 30
+      "id": 28
     },
     {
-      "id": 31,
+      "id": 29,
       "date": "2026-12-25",
       "time": "10:00",
       "title": "Visita el Mirador del CCCB 2026",
@@ -639,7 +599,7 @@
       "source": "CCCB"
     },
     {
-      "id": 32,
+      "id": 30,
       "date": "2026-12-25",
       "date_end": "",
       "time": "19:00",
@@ -678,7 +638,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 33
+      "id": 31
     },
     {
       "title": "Mercat dels Encants",
@@ -699,7 +659,7 @@
       "date": "2026-12-26",
       "date_end": "2026-12-26",
       "time": "09:00",
-      "id": 34
+      "id": 32
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -720,10 +680,10 @@
       "date": "2026-12-27",
       "date_end": "2026-12-27",
       "time": "",
-      "id": 35
+      "id": 33
     },
     {
-      "id": 36,
+      "id": 34,
       "date": "2026-12-28",
       "date_end": "",
       "time": "12:00",
@@ -741,6 +701,27 @@
       "desc": "—Orquestra Simfònica del Vallès & Rubio",
       "url": "https://www.palaumusica.cat/ca/concert-d-any-nou_1623745",
       "image": "https://www.palaumusica.cat/images/1634296/image_column.jpg",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 35,
+      "date": "2026-12-28",
+      "date_end": "",
+      "time": "20:30",
+      "title": "Llach Simfònic",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "Un pont de mar blava",
+      "url": "https://www.palaumusica.cat/ca/llach-simfonic_1736746",
+      "image": "https://www.palaumusica.cat/images/1736740/image_column.jpg",
       "source": "Palau de la Música"
     },
     {
@@ -762,7 +743,7 @@
       "date": "2026-12-30",
       "date_end": "2026-12-30",
       "time": "09:00",
-      "id": 37
+      "id": 36
     },
     {
       "title": "Mercat dels Encants",
@@ -783,7 +764,7 @@
       "date": "2027-01-01",
       "date_end": "2027-01-01",
       "time": "09:00",
-      "id": 38
+      "id": 37
     },
     {
       "title": "Mercat de Glòries",
@@ -804,7 +785,7 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 39
+      "id": 38
     },
     {
       "title": "Mercat dels Encants",
@@ -825,7 +806,7 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 40
+      "id": 39
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -846,7 +827,7 @@
       "date": "2027-01-03",
       "date_end": "2027-01-03",
       "time": "",
-      "id": 41
+      "id": 40
     },
     {
       "title": "Mercat dels Encants",
@@ -866,6 +847,27 @@
       "source": "Mercats BCN",
       "date": "2027-01-06",
       "date_end": "2027-01-06",
+      "time": "09:00",
+      "id": 41
+    },
+    {
+      "title": "Mercat dels Encants",
+      "venue": "Encants Vells",
+      "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
+      "type": "food",
+      "free": true,
+      "price": "Gratuït",
+      "recurrence": "Dil·luns, Dimecres, Divendres i Dissabte 9h–20h",
+      "description": "El mercat de segona mà més gran de Barcelona, sota una coberta espectacular al costat de Glòries. Roba, mobles, col·leccionisme i rareses.",
+      "tags": [
+        "food",
+        "free"
+      ],
+      "emoji": "🏺",
+      "bg": "#EBF5E8",
+      "source": "Mercats BCN",
+      "date": "2027-01-08",
+      "date_end": "2027-01-08",
       "time": "09:00",
       "id": 42
     },
