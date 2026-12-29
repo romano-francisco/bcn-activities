@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:56:45.096286",
+  "generated_at": "2026-12-29T08:02:34.999351",
   "sources": [
     "cccb",
     "damm",
@@ -13,7 +13,7 @@
   "events": [
     {
       "id": 1,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "date_end": "",
       "time": "11:00",
       "title": "BaBeBra & Mozart",
@@ -34,7 +34,7 @@
     },
     {
       "id": 2,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "date_end": "",
       "time": "12:00",
       "title": "Concert d’Any Nou",
@@ -55,7 +55,7 @@
     },
     {
       "id": 3,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "date_end": "",
       "time": "20:30",
       "title": "Llach Simfònic",
