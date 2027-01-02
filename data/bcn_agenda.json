@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:02:38.853667",
+  "generated_at": "2027-01-02T07:42:05.908677",
   "sources": [
     "cccb",
     "damm",
@@ -11,69 +11,6 @@
   ],
   "total": 153,
   "events": [
-    {
-      "title": "Mercat dels Encants",
-      "venue": "Encants Vells",
-      "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
-      "type": "food",
-      "free": true,
-      "price": "Gratuït",
-      "recurrence": "Dil·luns, Dimecres, Divendres i Dissabte 9h–20h",
-      "description": "El mercat de segona mà més gran de Barcelona, sota una coberta espectacular al costat de Glòries. Roba, mobles, col·leccionisme i rareses.",
-      "tags": [
-        "food",
-        "free"
-      ],
-      "emoji": "🏺",
-      "bg": "#EBF5E8",
-      "source": "Mercats BCN",
-      "date": "2027-01-01",
-      "date_end": "2027-01-01",
-      "time": "09:00",
-      "id": 1
-    },
-    {
-      "id": 2,
-      "date": "2027-01-01",
-      "date_end": "",
-      "time": "17:00",
-      "title": "Gran Gala Flamenc",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "",
-      "url": "https://www.palaumusica.cat/ca/gran-gala-flamenc_927626",
-      "image": "https://www.palaumusica.cat/images/163703/image_column.webp",
-      "source": "Palau de la Música"
-    },
-    {
-      "id": 3,
-      "date": "2027-01-01",
-      "date_end": "",
-      "time": "21:00",
-      "title": "Concert d’Any Nou",
-      "venue": "Palau de la Música Catalana",
-      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
-      "type": "music",
-      "free": false,
-      "price": "",
-      "emoji": "🎶",
-      "bg": "#FFF0EB",
-      "tags": [
-        "music"
-      ],
-      "desc": "—Orquestra Simfònica del Vallès & Rubio",
-      "url": "https://www.palaumusica.cat/ca/concert-d-any-nou_1623745",
-      "image": "https://www.palaumusica.cat/images/1634296/image_column.jpg",
-      "source": "Palau de la Música"
-    },
     {
       "title": "Mercat de Glòries",
       "venue": "Mercat de Glòries",
@@ -93,7 +30,7 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 4
+      "id": 1
     },
     {
       "title": "Mercat dels Encants",
@@ -114,10 +51,10 @@
       "date": "2027-01-02",
       "date_end": "2027-01-02",
       "time": "09:00",
-      "id": 5
+      "id": 2
     },
     {
-      "id": 6,
+      "id": 3,
       "date": "2027-01-02",
       "date_end": "",
       "time": "12:00",
@@ -135,6 +72,48 @@
       "desc": "—Orquestra Simfònica del Vallès",
       "url": "https://www.palaumusica.cat/ca/el-trencanous-de-txaikovski_1623739",
       "image": "https://www.palaumusica.cat/images/1634279/image_column.jpg",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 4,
+      "date": "2027-01-02",
+      "date_end": "",
+      "time": "18:00",
+      "title": "Concert Kirtan Any Nou",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "Més que un concert, una experiència",
+      "url": "https://www.palaumusica.cat/ca/concert-kirtan-any-nou_1539522",
+      "image": "https://www.palaumusica.cat/images/1539516/image_column.png",
+      "source": "Palau de la Música"
+    },
+    {
+      "id": 5,
+      "date": "2027-01-02",
+      "date_end": "",
+      "time": "18:00",
+      "title": "Concert d’Any Nou",
+      "venue": "Palau de la Música Catalana",
+      "venue_address": "C/ Palau de la Música, 4-6, 08003 Barcelona",
+      "type": "music",
+      "free": false,
+      "price": "",
+      "emoji": "🎶",
+      "bg": "#FFF0EB",
+      "tags": [
+        "music"
+      ],
+      "desc": "—Orquestra Simfònica del Vallès & Rubio",
+      "url": "https://www.palaumusica.cat/ca/concert-d-any-nou_1623745",
+      "image": "https://www.palaumusica.cat/images/1634296/image_column.jpg",
       "source": "Palau de la Música"
     },
     {
@@ -156,7 +135,7 @@
       "date": "2027-01-03",
       "date_end": "2027-01-03",
       "time": "",
-      "id": 7
+      "id": 6
     },
     {
       "title": "Mercat dels Encants",
@@ -177,7 +156,7 @@
       "date": "2027-01-06",
       "date_end": "2027-01-06",
       "time": "09:00",
-      "id": 8
+      "id": 7
     },
     {
       "title": "Mercat dels Encants",
@@ -198,7 +177,7 @@
       "date": "2027-01-08",
       "date_end": "2027-01-08",
       "time": "09:00",
-      "id": 9
+      "id": 8
     },
     {
       "title": "Mercat de Glòries",
@@ -219,7 +198,7 @@
       "date": "2027-01-09",
       "date_end": "2027-01-09",
       "time": "09:00",
-      "id": 10
+      "id": 9
     },
     {
       "title": "Mercat dels Encants",
@@ -240,7 +219,7 @@
       "date": "2027-01-09",
       "date_end": "2027-01-09",
       "time": "09:00",
-      "id": 11
+      "id": 10
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -261,10 +240,10 @@
       "date": "2027-01-10",
       "date_end": "2027-01-10",
       "time": "",
-      "id": 12
+      "id": 11
     },
     {
-      "id": 13,
+      "id": 12,
       "date": "2027-01-11",
       "date_end": "",
       "time": "20:00",
@@ -303,10 +282,10 @@
       "date": "2027-01-13",
       "date_end": "2027-01-13",
       "time": "09:00",
-      "id": 14
+      "id": 13
     },
     {
-      "id": 15,
+      "id": 14,
       "date": "2027-01-13",
       "date_end": "",
       "time": "20:00",
@@ -327,7 +306,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 16,
+      "id": 15,
       "date": "2027-01-14",
       "time": "17:30",
       "title": "Visita guiada a «Tros de dona», Sala Barcelona del Museu Terra",
@@ -346,7 +325,7 @@
       "source": "CCCB"
     },
     {
-      "id": 17,
+      "id": 16,
       "date": "2027-01-14",
       "time": "18:30",
       "title": "Donna Haraway i Helen Torres",
@@ -383,7 +362,7 @@
       "date": "2027-01-15",
       "date_end": "2027-01-15",
       "time": "09:00",
-      "id": 18
+      "id": 17
     },
     {
       "title": "Mercat de Glòries",
@@ -404,7 +383,7 @@
       "date": "2027-01-16",
       "date_end": "2027-01-16",
       "time": "09:00",
-      "id": 19
+      "id": 18
     },
     {
       "title": "Mercat dels Encants",
@@ -425,7 +404,7 @@
       "date": "2027-01-16",
       "date_end": "2027-01-16",
       "time": "09:00",
-      "id": 20
+      "id": 19
     },
     {
       "title": "Mercat de l'Avinguda Gaudí",
@@ -446,10 +425,10 @@
       "date": "2027-01-17",
       "date_end": "2027-01-17",
       "time": "",
-      "id": 21
+      "id": 20
     },
     {
-      "id": 22,
+      "id": 21,
       "date": "2027-01-17",
       "time": "18:00",
       "title": "Poetry Slam Barcelona",
@@ -468,7 +447,7 @@
       "source": "CCCB"
     },
     {
-      "id": 23,
+      "id": 22,
       "date": "2027-01-18",
       "time": "18:30",
       "title": "Energia nuclear i transició energètica",
@@ -487,7 +466,7 @@
       "source": "CCCB"
     },
     {
-      "id": 24,
+      "id": 23,
       "date": "2027-01-19",
       "time": "12:00",
       "title": "Transició energètica i crisi climàtica",
@@ -524,10 +503,10 @@
       "date": "2027-01-20",
       "date_end": "2027-01-20",
       "time": "09:00",
-      "id": 25
+      "id": 24
     },
     {
-      "id": 26,
+      "id": 25,
       "date": "2027-01-20",
       "time": "17:00",
       "title": "Presentació i visita a l’exposició «Aurèlia Muñoz. Ens», MACBA",
@@ -546,7 +525,7 @@
       "source": "CCCB"
     },
     {
-      "id": 27,
+      "id": 26,
       "date": "2027-01-20",
       "time": "18:30",
       "title": "Jayati Ghosh i Susana Ruiz",
@@ -565,7 +544,7 @@
       "source": "CCCB"
     },
     {
-      "id": 28,
+      "id": 27,
       "date": "2027-01-20",
       "time": "18:30",
       "title": "«Últimos especímenes antes de la extinción», de Maria Reva",
@@ -602,10 +581,10 @@
       "date": "2027-01-22",
       "date_end": "2027-01-22",
       "time": "09:00",
-      "id": 29
+      "id": 28
     },
     {
-      "id": 30,
+      "id": 29,
       "date": "2027-01-22",
       "time": "11:30",
       "title": "Anem al circ!",
@@ -642,7 +621,7 @@
       "date": "2027-01-23",
       "date_end": "2027-01-23",
       "time": "09:00",
-      "id": 31
+      "id": 30
     },
     {
       "title": "Mercat dels Encants",
@@ -663,10 +642,10 @@
       "date": "2027-01-23",
       "date_end": "2027-01-23",
       "time": "09:00",
-      "id": 32
+      "id": 31
     },
     {
-      "id": 33,
+      "id": 32,
       "date": "2027-01-23",
       "time": "11:00",
       "title": "Imaginar el risc",
@@ -703,10 +682,10 @@
       "date": "2027-01-24",
       "date_end": "2027-01-24",
       "time": "",
-      "id": 34
+      "id": 33
     },
     {
-      "id": 35,
+      "id": 34,
       "date": "2027-01-24",
       "date_end": "",
       "time": "17:30",
@@ -727,7 +706,7 @@
       "source": "Palau de la Música"
     },
     {
-      "id": 36,
+      "id": 35,
       "date": "2027-01-25",
       "date_end": "",
       "time": "20:00",
@@ -766,10 +745,10 @@
       "date": "2027-01-27",
       "date_end": "2027-01-27",
       "time": "09:00",
-      "id": 37
+      "id": 36
     },
     {
-      "id": 38,
+      "id": 37,
       "date": "2027-01-27",
       "time": "18:00",
       "title": "Visita guiada a l'exposició «L'era atòmica»",
@@ -788,7 +767,7 @@
       "source": "CCCB"
     },
     {
-      "id": 39,
+      "id": 38,
       "date": "2027-01-28",
       "time": "18:30",
       "title": "Totalitarisme tecnològic",
@@ -805,6 +784,27 @@
       "url": "https://www.cccb.org/ca/w/activitats/totalitarisme-tecnologic",
       "image": "https://www.cccb.org/documents/4284035/6540101/Scwarz_Peirano_Promeses_i_malsons_de_l%27era_at%C3%B2mica.jpg/786bef17-cdeb-77af-fbd1-a4fb66bce088?version=1.0&t=1795516332675",
       "source": "CCCB"
+    },
+    {
+      "title": "Mercat dels Encants",
+      "venue": "Encants Vells",
+      "venue_address": "Carrer dels Castillejos, 158, 08013 Barcelona",
+      "type": "food",
+      "free": true,
+      "price": "Gratuït",
+      "recurrence": "Dil·luns, Dimecres, Divendres i Dissabte 9h–20h",
+      "description": "El mercat de segona mà més gran de Barcelona, sota una coberta espectacular al costat de Glòries. Roba, mobles, col·leccionisme i rareses.",
+      "tags": [
+        "food",
+        "free"
+      ],
+      "emoji": "🏺",
+      "bg": "#EBF5E8",
+      "source": "Mercats BCN",
+      "date": "2027-01-29",
+      "date_end": "2027-01-29",
+      "time": "09:00",
+      "id": 39
     },
     {
       "id": 40,
